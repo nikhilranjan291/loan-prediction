@@ -66,7 +66,7 @@ Higher income increases approval chances
 Asset values contribute to better predictions
 
 
-# Run the script
+##@@ Run the script
 python main.py
 📷 Output
 Accuracy comparison of models
